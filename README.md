@@ -1,0 +1,1 @@
+# kormos-szamay-judit-pszichologus
